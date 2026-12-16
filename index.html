@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b0b">
+  <meta name="description" content="A celebration of love — an invitation by ACH Invites.">
+  <title>Wedding Invitation | ACH Invites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading invitation">
+    <div class="loader-mark">A<span>♥</span>C</div>
+    <p>Preparing your invitation</p>
+    <div class="loader-line"><i></i></div>
+  </div>
+
+  <div class="music-hint" id="musicHint">Tap the music button for the full experience</div>
+  <button class="music-toggle" id="musicToggle" aria-label="Play or pause music" title="Play or pause music">
+    <span class="music-icon">♫</span><span class="music-label">Music</span>
+  </button>
+  <audio id="weddingAudio" loop></audio>
+
+  <main id="invitation" class="is-loading">
+    <section class="hero scene" id="home">
+      <div class="hero-bg parallax-bg" data-speed="0.18"></div>
+      <div class="hero-shade"></div>
+      <div class="grain"></div>
+      <div class="floating-petals" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">Together with our families</p>
+        <div class="ornament reveal"><span></span> ✦ <span></span></div>
+        <h1 class="couple-names reveal"><span id="brideName">Aarohi</span><em>&</em><span id="groomName">Arjun</span></h1>
+        <p class="hero-subtitle reveal" id="heroSubtitle">invite you to celebrate the beginning of forever</p>
+        <div class="hero-date reveal">
+          <span id="heroDate">18 · FEBRUARY · 2027</span>
+          <small id="heroVenue">UDAIPUR · RAJASTHAN</small>
+        </div>
+        <a class="scroll-cue reveal" href="#story"><span>Scroll to explore</span><i></i></a>
+      </div>
+      <div class="hero-side-note">A CELEBRATION OF LOVE · ACH INVITES</div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-watermark">प्रेम</div>
+      <div class="section-inner">
+        <p class="eyebrow reveal">A beautiful beginning</p>
+        <h2 class="section-title reveal">Two hearts.<br><em>One beautiful</em> journey.</h2>
+        <div class="gold-rule reveal"></div>
+        <p class="body-copy reveal" id="welcomeMessage">With the blessings of our families, we invite you to be part of a celebration filled with love, laughter and cherished memories.</p>
+        <p class="script-note reveal">Your presence is our greatest gift</p>
+      </div>
+    </section>
+
+    <section class="couple-section scene">
+      <div class="couple-back parallax-bg" data-speed="0.12"></div>
+      <div class="couple-overlay"></div>
+      <div class="couple-layout">
+        <article class="person-card reveal">
+          <div class="portrait-frame tilt-card"><img id="bridePhoto" alt="Bride portrait" src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=85"></div>
+          <p class="eyebrow">The bride</p>
+          <h3 id="brideFullName">Aarohi Sharma</h3>
+          <p id="brideFamily">Daughter of the Sharma family</p>
+        </article>
+        <div class="ampersand reveal"> & </div>
+        <article class="person-card reveal">
+          <div class="portrait-frame tilt-card"><img id="groomPhoto" alt="Groom portrait" src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=900&q=85"></div>
+          <p class="eyebrow">The groom</p>
+          <h3 id="groomFullName">Arjun Mehta</h3>
+          <p id="groomFamily">Son of the Mehta family</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="countdown-section section-pad">
+      <p class="eyebrow reveal">The countdown begins</p>
+      <h2 class="section-title reveal">Until <em>forever</em></h2>
+      <div class="countdown reveal" id="countdown">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <b>:</b><div><strong id="hours">00</strong><span>Hours</span></div>
+        <b>:</b><div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <b>:</b><div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <p class="countdown-caption" id="countdownCaption">The most beautiful day is almost here</p>
+    </section>
+
+    <section class="events-section section-pad" id="events">
+      <div class="events-bg parallax-bg" data-speed="0.1"></div>
+      <div class="events-content">
+        <p class="eyebrow reveal">Save the celebrations</p>
+        <h2 class="section-title reveal">Wedding <em>festivities</em></h2>
+        <div class="event-list" id="eventList"></div>
+      </div>
+    </section>
+
+    <section class="venue-section scene" id="venue">
+      <div class="venue-bg parallax-bg" data-speed="0.16"></div>
+      <div class="venue-glass reveal">
+        <p class="eyebrow">The destination</p>
+        <h2 id="venueName">The Royal Palace</h2>
+        <p id="venueAddress">Lake Pichola, Udaipur, Rajasthan, India</p>
+        <p class="venue-date" id="venueDate">18 February 2027 · 7:00 PM onwards</p>
+        <a class="gold-button" id="mapLink" href="https://maps.google.com" target="_blank" rel="noopener">Explore location <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="rsvp-section section-pad" id="rsvp">
+      <p class="eyebrow reveal">We would be honoured</p>
+      <h2 class="section-title reveal">Your presence<br>makes it <em>complete.</em></h2>
+      <p class="body-copy reveal">Please let us know if you can join our celebration.</p>
+      <a class="gold-button reveal" id="rsvpLink" href="#" target="_blank" rel="noopener">Confirm your presence <span>↗</span></a>
+      <div class="closing-ornament">✦</div>
+      <p class="closing-names" id="closingNames">Aarohi & Arjun</p>
+      <p class="closing-thanks">With love and warm regards</p>
+      <footer>CRAFTED WITH LOVE BY <strong>ACH INVITES</strong></footer>
+    </section>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
